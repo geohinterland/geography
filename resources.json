@@ -1,51 +1,30 @@
 [
   {
     "category": "地圖與投影",
-    "title": "地圖投影互動教材",
-    "description": "",
-    "url": "",
-    "enabled": true
-  },
-  {
-    "category": "地圖與投影",
     "title": "GIS 環域分析",
-    "description": "",
-    "url": "",
+    "description": "以點、線、面為中心建立單一及多重環域。",
+    "url": "https://geohinterland.github.io/gis/buffer.html",
     "enabled": true
   },
   {
     "category": "地圖與投影",
     "title": "GIS 路徑分析",
-    "description": "",
-    "url": "",
+    "description": "觀察道路網絡與時間可及性。",
+    "url": "https://geohinterland.github.io/gis/route.html",
     "enabled": true
   },
   {
     "category": "地圖與投影",
     "title": "GIS 疊圖分析",
-    "description": "",
-    "url": "",
+    "description": "疊加不同地理圖層，探索空間關聯。",
+    "url": "https://geohinterland.github.io/gis/overlay.html",
     "enabled": true
   },
   {
     "category": "地形",
     "title": "等高線圖與立體地形",
-    "description": "",
-    "url": "",
-    "enabled": true
-  },
-  {
-    "category": "氣候與自然景觀",
-    "title": "氣溫雨量圖產生器",
-    "description": "",
-    "url": "",
-    "enabled": true
-  },
-  {
-    "category": "氣候與自然景觀",
-    "title": "行星風系",
-    "description": "",
-    "url": "",
+    "description": "等高線、地形剖面、3D 地形及視閾分析。",
+    "url": "https://geohinterland.github.io/dem/contour-generator.html",
     "enabled": true
   }
 ]
