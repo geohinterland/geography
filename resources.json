@@ -1,0 +1,51 @@
+[
+  {
+    "category": "地圖與投影",
+    "title": "地圖投影互動教材",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "地圖與投影",
+    "title": "GIS 環域分析",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "地圖與投影",
+    "title": "GIS 路徑分析",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "地圖與投影",
+    "title": "GIS 疊圖分析",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "地形",
+    "title": "等高線圖與立體地形",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "氣候與自然景觀",
+    "title": "氣溫雨量圖產生器",
+    "description": "",
+    "url": "",
+    "enabled": true
+  },
+  {
+    "category": "氣候與自然景觀",
+    "title": "行星風系",
+    "description": "",
+    "url": "",
+    "enabled": true
+  }
+]
