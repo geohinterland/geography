@@ -1,5 +1,20 @@
 [
   {
+    "title": "V2.1 一鍵發布功能測試",
+    "date": "2026-12-08",
+    "category": "文章資訊",
+    "summary": "測試新版文章與圖片自動發布功能。",
+    "image": "images/cover-f01c9a22-73a7-42ef-9dfc-42510532b35b.jpg",
+    "imageAlt": "",
+    "content": "一鍵發布功能測試\n\n這篇文章用來測試地理教學網站 V2.1 的文章發布功能。\n\n本次測試包含富文字編輯、封面圖片、內文圖片、文章分類、標籤搜尋，以及 GitHub 自動提交功能。\n\n測試完成後，本篇文章將予以刪除。",
+    "url": "",
+    "tags": [
+      "網站測試",
+      "公告"
+    ],
+    "contentHtml": "<h2>一鍵發布功能測試</h2><p>這篇文章用來測試地理教學網站 V2.1 的文章發布功能。</p><p>本次測試包含富文字編輯、封面圖片、內文圖片、文章分類、標籤搜尋，以及 GitHub 自動提交功能。</p><p>測試完成後，本篇文章將予以刪除。</p><p><img src=\"https://geohinterland.github.io/geography/images/inline-9ec08df1-a97c-494e-b1d7-14621bd4df75.jpg\" alt=\"課本圖1-9 東南亞宗教信仰分布(全彩).jpg\" loading=\"lazy\"></p><p><img src=\"https://geohinterland.github.io/geography/images/inline-4858eea1-3e9f-4cf2-89e1-9a5d3829e94a.jpg\" alt=\"課本圖3-5 西亞北非氣候區圖(全彩).jpg\" loading=\"lazy\"></p><p><br></p><p></p>"
+  },
+  {
     "title": "這是更新後的文字editor",
     "date": "2026-12-07",
     "category": "文章資訊",
